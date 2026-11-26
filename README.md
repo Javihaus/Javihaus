@@ -96,11 +96,13 @@ If your AI system has to go into production and someone has to sign for it, send
 
 # Otwin
 
+<br>
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/otwin-core/otwin/main/assets/brand/otwin-github-header-1a.png" width="100%" alt="otwin: open digital twins of real equipment">
+<img src="https://github.com/otwin-core/otwin/blob/ff6e5737cea1a4ac8e77aa528165dadc8b2e4923/assets/brand/logo-2400.png" width="60%">
 
-<br> 
+<br><br>
 
 [![otwin](https://github-readme-stats-extended.vercel.app/api/pin/?username=otwin-core&repo=otwin&theme=radical)](https://github.com/otwin-core/otwin) 
 
@@ -134,13 +136,5 @@ If your AI system has to go into production and someone has to sign for it, send
 <br>
 
 ## Papers and code
-
-| Paper | Venue | Code |
-|---|---|---|
-| Geometry of Validity: Analyzing Trajectories Beyond Linear Probes | NeurReps, NeurIPS 2026 workshop | [code](https://github.com/Javihaus/Geometric-Analysis-of-Reasoning-Trajectories-in-LLMs) |
-| Physics-informed digital twin for grid-scale energy storage | IEEE PES General Meeting 2026, invited talk | [otwin-hybrid](https://github.com/otwin-core/otwin-hybrid) |
-| Hamiltonian Neural Networks for Robust Out-of-Time Credit Scoring | IEEE DSA 2025 | [code](https://github.com/Javihaus/Hamiltonian-Neural-Network-Optimization) |
-| Semantic Grounding Index: Geometric Bounds on Context Engagement in RAG Systems | arXiv, 2025 | [groundlens](https://github.com/groundlens-dev/groundlens) |
-| Perplexity-Based Adjacency for Uncertainty Quantification | arXiv | [code](https://github.com/Javihaus/Perplexity-Based-Adjacency-for-Uncertainty-Quantification) |
 
 Full list of papers: [Google Scholar](https://scholar.google.com/citations?user=cqDaAlEAAAAJ)
