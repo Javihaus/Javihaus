@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://github.com/Javihaus/Javihaus/blob/4e7f4167ef22bfaef5256915c2228f9c517b570d/Firma.png" width="150">
+
+</div>
+
 # About me
 AI Engineer & Applied Researcher. I build AI systems whose behaviour can be measured, verified and trusted: LLM evaluation and verification, digital twins and calibrated forecasting.
 
@@ -39,13 +45,7 @@ If your AI system has to go into production and someone has to sign for it, send
 
 [![Zeropoint on PyPI](https://img.shields.io/pypi/v/zeropoint?label=zeropoint&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/javihaus/zeropoint/)
 
-
-
-
-<br>
-
-
-<br>
+<br><br>
 
 # Groundlens
 
