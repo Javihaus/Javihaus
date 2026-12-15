@@ -28,7 +28,7 @@ If your AI system has to go into production and someone has to sign for it, send
 
 # ZeroPoint
 
-<img src="https://raw.githubusercontent.com/Javihaus/zeropoint/main/assets/zeropoint-header.png" width="100%" alt="ZeroPoint: four spheres above a floor; three float at different heights, the fourth almost touches the ground">
+<img src="https://github.com/Javihaus/zeropoint/blob/6eb7f9f308c97d666cc99d38c6df0a6f06d8f5c9/docs/assets/logo.png" width="150" alt="ZeroPoint: four spheres above a floor; three float at different heights, the fourth almost touches the ground">
 
 <br><br>
 
@@ -51,9 +51,7 @@ If your AI system has to go into production and someone has to sign for it, send
 
 <div align="center">
 
-<br>
-
-![GroundLens: the answer and its passages go through GroundLens first, then an LLM judge, then human review. A policy decides, and every check leaves a signed record.](https://raw.githubusercontent.com/groundlens-dev/groundlens/main/docs/assets/groundlens_diagram.png)
+<img src="https://github.com/groundlens-dev/groundlens/blob/c37a02096e0a2752aef91382c56fe99e3cbcfa70/docs/assets/groundlens_header.png" width="750">
 
 [![groundlens](https://github-readme-stats-extended.vercel.app/api/pin/?username=groundlens-dev&repo=groundlens&theme=radical)](https://github.com/groundlens-dev/groundlens)
 
@@ -84,13 +82,6 @@ If your AI system has to go into production and someone has to sign for it, send
   <img src="https://raw.githubusercontent.com/groundlens-dev/groundlens/main/docs/assets/openclaw-light.png" height="30" alt="OpenClaw">
 </picture></a>
 
-<br><br>
-
-<a href="https://cursor.com/en/install-mcp?name=groundlens&amp;config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyItLWZyb20iLCJncm91bmRsZW5zW21jcF0iLCJncm91bmRsZW5zIiwibWNwIl19"><img src="https://cursor.com/deeplink/mcp-install-dark.svg" height="32" alt="Add GroundLens to Cursor"></a>&nbsp;
-<a href="https://vscode.dev/redirect/mcp/install?name=groundlens&amp;config=%7B%22command%22%3A%22uvx%22%2C%22args%22%3A%5B%22--from%22%2C%22groundlens%5Bmcp%5D%22%2C%22groundlens%22%2C%22mcp%22%5D%7D"><img src="https://img.shields.io/badge/VS_Code-Install_GroundLens-0098FF?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" height="32" alt="Install GroundLens in VS Code"></a>&nbsp;
-<a href="#mcp"><img src="https://img.shields.io/badge/Claude_Code-Add_the_plugin-D97757?style=for-the-badge&amp;logo=claude&amp;logoColor=white" height="32" alt="Add the GroundLens plugin to Claude Code"></a>
-
-<br><br>
 
 </div>
 
