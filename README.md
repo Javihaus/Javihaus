@@ -30,33 +30,21 @@ If your AI system has to go into production and someone has to sign for it, send
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=javihaus&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=catppuccin_latte)](https://github-stats-extended.vercel.app/api?username=javihaus&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=catppuccin_latte)
 
-<br>
-
-# ZeroPoint
-
-<img src="https://github.com/Javihaus/zeropoint/blob/6eb7f9f308c97d666cc99d38c6df0a6f06d8f5c9/docs/assets/logo.png" width="150" alt="ZeroPoint: four spheres above a floor; three float at different heights, the fourth almost touches the ground">
-
 <br><br>
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=groundlens-dev&repo=javihaus%2Fzeropoint&show_owner=true&description_lines_count=3&disable_animations=false&theme=darcula)](https://github.com/javihaus/zeropoint)
-
-
-<br>
-
-[![Zeropoint on PyPI](https://img.shields.io/pypi/v/zeropoint?label=zeropoint&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/javihaus/zeropoint/)
-
-<br><br>
-
-# Groundlens
 
 <div align="center">
 
-<img src="https://github.com/groundlens-dev/groundlens/blob/c37a02096e0a2752aef91382c56fe99e3cbcfa70/docs/assets/groundlens_header.png" width="750">
+<img src="https://github.com/groundlens-dev/groundlens/blob/c37a02096e0a2752aef91382c56fe99e3cbcfa70/docs/assets/groundlens_header.png" width="550">
+
+<br><br>
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=groundlens-dev&repo=groundlens-dev%2Fgroundlens&show_owner=true&description_lines_count=3&disable_animations=false&theme=nord)](https://github.com/groundlens-dev/groundlens)
+
+[![GroundLens MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/groundlens-dev/groundlens/badges/card.svg)](https://glama.ai/mcp/servers/groundlens-dev/groundlens)
 <br>
 
 [![GroundLens on PyPI](https://img.shields.io/pypi/v/groundlens?label=groundlens&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/groundlens/)
+[![GroundLens MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/groundlens-dev/groundlens/badges/score.svg)](https://glama.ai/mcp/servers/groundlens-dev/groundlens)
 
 <br>
 
@@ -84,19 +72,35 @@ If your AI system has to go into production and someone has to sign for it, send
 
 </div>
 
-# Otwin
+<br><br>
 
-<br>
+# ZeroPoint
 
-<div align="center">
-
-<img src="https://github.com/otwin-core/otwin/blob/ff6e5737cea1a4ac8e77aa528165dadc8b2e4923/assets/brand/logo-2400.png" width="60%">
+<img src="https://github.com/Javihaus/zeropoint/blob/6eb7f9f308c97d666cc99d38c6df0a6f06d8f5c9/docs/assets/logo.png" width="110" alt="ZeroPoint: four spheres above a floor; three float at different heights, the fourth almost touches the ground">
 
 <br><br>
 
-[![otwin](https://github-readme-stats-extended.vercel.app/api/pin/?username=otwin-core&repo=otwin&theme=radical)](https://github.com/otwin-core/otwin) 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=groundlens-dev&repo=javihaus%2Fzeropoint&show_owner=true&description_lines_count=3&disable_animations=false&theme=darcula)](https://github.com/javihaus/zeropoint)
 
-[![otwin-hybrid](https://github-readme-stats-extended.vercel.app/api/pin/?username=otwin-core&repo=otwin-hybrid&theme=radical)](https://github.com/otwin-core/otwin-hybrid)
+
+<br>
+
+[![Zeropoint on PyPI](https://img.shields.io/pypi/v/zeropoint?label=zeropoint&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/javihaus/zeropoint/)
+
+<br><br>
+
+
+<div align="center">
+
+<img src="https://github.com/otwin-core/otwin/blob/ff6e5737cea1a4ac8e77aa528165dadc8b2e4923/assets/brand/logo-2400.png" width="40%">
+
+<br><br>
+
+[![otwin-spec](https://github-readme-stats-extended.vercel.app/api/pin/?username=otwin-core&repo=otwin-spec&show_owner=true&description_lines_count=1&disable_animations=false&theme=nord)](https://github.com/otwin-core/otwin-spec)
+[![otwin](https://github-readme-stats-extended.vercel.app/api/pin/?username=otwin-core&repo=otwin&show_owner=true&description_lines_count=1&disable_animations=false&theme=nord)](https://github.com/otwin-core/otwin) 
+
+[![otwin-hybrid](https://github-readme-stats-extended.vercel.app/api/pin/?username=otwin-core&repo=otwin-hybrid&show_owner=true&description_lines_count=1&disable_animations=false&theme=nord)](https://github.com/otwin-core/otwin-hybrid)
+[![otwin-home](https://github-readme-stats-extended.vercel.app/api/pin/?username=otwin-core&repo=otwin-home&show_owner=true&description_lines_count=1&disable_animations=false&theme=nord)](https://github.com/otwin-core/otwin-home)
 
 <br>
 
