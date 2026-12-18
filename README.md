@@ -28,7 +28,7 @@ If your AI system has to go into production and someone has to sign for it, send
 
 <div align="center">
 
-[![My account](https://github-stats-extended.vercel.app/api?username=javihaus)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=javihaus&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=catppuccin_latte)](https://github-stats-extended.vercel.app/api?username=javihaus&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=catppuccin_latte)
 
 <br>
 
@@ -38,7 +38,7 @@ If your AI system has to go into production and someone has to sign for it, send
 
 <br><br>
 
-[![zeropoint](https://github-readme-stats-extended.vercel.app/api/pin/?username=javihaus&repo=zeropoint&theme=radical)](https://github.com/javihaus/zeropoint) 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=groundlens-dev&repo=javihaus%2Fzeropoint&show_owner=true&description_lines_count=3&disable_animations=false&theme=darcula)](https://github.com/javihaus/zeropoint)
 
 
 <br>
@@ -53,8 +53,7 @@ If your AI system has to go into production and someone has to sign for it, send
 
 <img src="https://github.com/groundlens-dev/groundlens/blob/c37a02096e0a2752aef91382c56fe99e3cbcfa70/docs/assets/groundlens_header.png" width="750">
 
-[![groundlens](https://github-readme-stats-extended.vercel.app/api/pin/?username=groundlens-dev&repo=groundlens&theme=radical)](https://github.com/groundlens-dev/groundlens)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=groundlens-dev&repo=groundlens-dev%2Fgroundlens&show_owner=true&description_lines_count=3&disable_animations=false&theme=nord)](https://github.com/groundlens-dev/groundlens)
 <br>
 
 [![GroundLens on PyPI](https://img.shields.io/pypi/v/groundlens?label=groundlens&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/groundlens/)
