@@ -28,7 +28,7 @@ If your AI system has to go into production and someone has to sign for it, send
 
 <div align="center">
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=javihaus&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=catppuccin_latte)](https://github-stats-extended.vercel.app/api?username=javihaus&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=catppuccin_latte)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=javihaus&show_icons=true&theme=ambient_gradient)](https://github-stats-extended.vercel.app/api?username=javihaus&show_icons=true&theme=ambient_gradient)
 
 <br><br>
 
@@ -38,9 +38,8 @@ If your AI system has to go into production and someone has to sign for it, send
 
 <br><br>
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=groundlens-dev&repo=groundlens-dev%2Fgroundlens&show_owner=true&description_lines_count=3&disable_animations=false&theme=nord)](https://github.com/groundlens-dev/groundlens)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=groundlens-dev&repo=groundlens-dev%2Fgroundlens&description_lines_count=1&disable_animations=false&theme=tokyonight)](https://github.com/groundlens-dev/groundlens)
 
-[![GroundLens MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/groundlens-dev/groundlens/badges/card.svg)](https://glama.ai/mcp/servers/groundlens-dev/groundlens)
 <br>
 
 [![GroundLens on PyPI](https://img.shields.io/pypi/v/groundlens?label=groundlens&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/groundlens/)
